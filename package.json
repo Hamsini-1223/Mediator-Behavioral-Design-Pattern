@@ -1,0 +1,30 @@
+{
+  "name": "mediator-pattern-typescript",
+  "version": "1.0.0",
+  "description": "Interactive console chat room demonstrating the Mediator Design Pattern in TypeScript",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node main.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "design-patterns",
+    "mediator-pattern",
+    "typescript",
+    "behavioral-patterns",
+    "interactive-console",
+    "chat-room"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
