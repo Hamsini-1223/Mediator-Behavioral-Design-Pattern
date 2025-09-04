@@ -1,10 +1,10 @@
-import { User } from "./User";
+import { User } from "./user";
 
 /**
  * ChatMediator Interface
  *
- * This defines how any chat room should work.
- * Users will communicate through this mediator, not directly with each other.
+ * Defines the contract for all chat room mediators.
+ * Users communicate through this interface, not directly with each other.
  */
 export interface ChatMediator {
   sendMessage(message: string, sender: User): void;

@@ -1,13 +1,15 @@
 {
   "name": "mediator-pattern-typescript",
   "version": "1.0.0",
-  "description": "Interactive console chat room demonstrating the Mediator Design Pattern in TypeScript",
-  "main": "dist/main.js",
+  "description": "Interactive TypeScript chat application demonstrating the Mediator Behavioral Design Pattern with comprehensive error handling",
+  "main": "dist/src/main.js",
   "scripts": {
     "build": "tsc",
-    "start": "node dist/main.js",
-    "dev": "ts-node main.ts",
-    "clean": "rm -rf dist"
+    "start": "node dist/src/main.js",
+    "dev": "ts-node src/main.ts",
+    "clean": "rimraf dist",
+    "prebuild": "npm run clean",
+    "prestart": "npm run build"
   },
   "keywords": [
     "design-patterns",
@@ -15,16 +17,28 @@
     "typescript",
     "behavioral-patterns",
     "interactive-console",
-    "chat-room"
+    "chat-room",
+    "error-handling",
+    "validation"
   ],
-  "author": "Your Name",
-  "license": "MIT",
+  "author": "Ms Hamsini S",
+  "license": "ISC",
   "devDependencies": {
     "@types/node": "^20.0.0",
+    "rimraf": "^5.0.0",
     "ts-node": "^10.9.0",
     "typescript": "^5.0.0"
   },
   "engines": {
-    "node": ">=16.0.0"
-  }
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/mediator-pattern-typescript.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/mediator-pattern-typescript/issues"
+  },
+  "homepage": "https://github.com/username/mediator-pattern-typescript#readme"
 }
